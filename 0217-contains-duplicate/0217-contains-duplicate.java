@@ -2,23 +2,17 @@ import java.util.HashSet;
 
 class Solution {
     public boolean containsDuplicate(int[] nums) {
+        HashSet <Integer> set = new HashSet<>();
 
-        // Create a HashSet
-        HashSet<Integer> set = new HashSet<>();
-
-        // Iterate through the array
-        for (int num : nums) {
-
-            // Check if number already exists
-            if (set.contains(num)) {
+        for(int i = 0; i < nums.length; i++){
+            if(set.contains(nums[i])){
                 return true;
+            } 
+            else{
+                set.add(nums[i]);
             }
-
-            // Store the number
-            set.add(num);
         }
 
-        // No duplicates found
         return false;
     }
 }
