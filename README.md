@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0217-contains-duplicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/ankit-goswami-26/DSA-journey/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ankit-goswami-26/DSA-journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0242-valid-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ankit-goswami-26/DSA-journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -54,12 +56,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0242-valid-anagram) |
 | [1773-count-items-matching-a-rule](https://github.com/ankit-goswami-26/DSA-journey/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ankit-goswami-26/DSA-journey/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ankit-goswami-26/DSA-journey/tree/master/0242-valid-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ankit-goswami-26/DSA-journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
